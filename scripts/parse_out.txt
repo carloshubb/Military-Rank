@@ -1,0 +1,20 @@
+﻿Found 77 list items
+  5/16_inch_star                           | 5/16 inch star (gold or silver)
+  "A"_Device                               | "A" Device
+  Arrowhead_device                         | Arrowhead device
+  Berlin_Airlift_Device                    | Berlin Airlift Device ( Cold War , 1947û1948)
+python : Traceback (most recent call last):
+At C:\Users\b\AppData\Local\Temp\ps-script-164058bb-5312-4cf2-8c17-3ac1746d13c9.ps1:89 char:1
++ python "e:\1freelancer\medal3\scripts\parse_wiki_devices.py" 2>&1 | O ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "e:\1freelancer\medal3\scripts\parse_wiki_devices.py", line 70, in <module>
+    main()
+  File "e:\1freelancer\medal3\scripts\parse_wiki_devices.py", line 52, in main
+    print(f"  {d['wiki_title'] or '?':40} | {d['text'][:70]}")
+  File "C:\Users\b\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2044' in position 61: character maps to <undefined>

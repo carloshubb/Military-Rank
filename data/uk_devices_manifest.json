@@ -1,0 +1,168 @@
+[
+  {
+    "category": "Devices",
+    "name": "Rosette",
+    "variant": "",
+    "size": "~9 mm",
+    "wiki": "Rosette (decoration)",
+    "commons_file": "Rosette_Silver_200px.png",
+    "notes": "Worn on ribbon bar for award of a bar or specified operational zone.",
+    "device_display": "Rosette"
+  },
+  {
+    "category": "Devices",
+    "name": "Crossed silver oak leaves",
+    "variant": "Gallantry on OBE/BEM",
+    "size": "",
+    "wiki": "Order of the British Empire",
+    "commons_file": "Crossed_silver_oakleaves.PNG",
+    "notes": "Emblem for gallantry awards of the OBE and BEM from 1958.",
+    "device_display": "Gallantry on OBE/BEM (Crossed silver oak leaves)"
+  },
+  {
+    "category": "Devices",
+    "name": "Medal bar",
+    "variant": "Decoration bar",
+    "size": "",
+    "wiki": "Medal bar",
+    "commons_file": "UK MM w Bar ribbon.svg",
+    "notes": "Worn on full-size decoration riband for each additional award.",
+    "device_display": "Decoration bar (Medal bar)"
+  },
+  {
+    "category": "Devices",
+    "name": "Medal clasp",
+    "variant": "Campaign clasp",
+    "size": "",
+    "wiki": "Medal bar",
+    "commons_file": "General_Service_Medal_1962_BAR.svg",
+    "notes": "Campaign/battle clasp on campaign medal riband; also worn miniature on ribbon bar.",
+    "device_display": "Campaign clasp (Medal clasp)"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "Mention in Dispatches",
+    "variant": "Bronze spray (1914-1920)",
+    "size": "",
+    "wiki": "Mentioned in dispatches",
+    "commons_file": "Ribbon - Victory Medal MID.png",
+    "device_display": "Bronze spray (1914-1920) (Mention in Dispatches)"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "Mention in Dispatches",
+    "variant": "Bronze oak leaf (1920-1993)",
+    "size": "",
+    "wiki": "Mentioned in dispatches",
+    "commons_file": "UK MID 1920-94.svg",
+    "device_display": "Bronze oak leaf (1920-1993) (Mention in Dispatches)"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "Mention in Dispatches",
+    "variant": "Silver oak leaf (1994+)",
+    "size": "",
+    "wiki": "Mentioned in dispatches",
+    "commons_file": "UK MID 1994.svg",
+    "device_display": "Silver oak leaf (1994+) (Mention in Dispatches)"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "King's Commendation for Brave Conduct",
+    "variant": "Silver laurel (1939-1994 as Queen's)",
+    "size": "",
+    "wiki": "King's Commendation for Brave Conduct",
+    "commons_file": "SilverLaurelLeaf ribbon.png",
+    "device_display": "Silver laurel (1939-1994 as Queen's) (King's Commendation for Brave Conduct)"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "King's Commendation for Valuable Service in the Air",
+    "variant": "",
+    "size": "",
+    "wiki": "King's Commendation for Valuable Service in the Air",
+    "commons_file": "General Service Medal with QCVS device.svg",
+    "device_display": "King's Commendation for Valuable Service in the Air"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "King's Commendation for Bravery",
+    "variant": "",
+    "size": "",
+    "wiki": "King's Commendation for Bravery",
+    "commons_file": "Queen's Commendation for Bravery.png",
+    "device_display": "King's Commendation for Bravery"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "King's Commendation for Bravery in the Air",
+    "variant": "",
+    "size": "",
+    "wiki": "King's Commendation for Bravery in the Air",
+    "commons_file": "King's Commendation for Brave Conduct badge.jpg",
+    "device_display": "King's Commendation for Bravery in the Air"
+  },
+  {
+    "category": "Commendation devices",
+    "name": "King's Commendation for Valuable Service",
+    "variant": "",
+    "size": "",
+    "wiki": "King's Commendation for Valuable Service",
+    "commons_file": "Queen's Commendation for Valuable Service.png",
+    "device_display": "King's Commendation for Valuable Service"
+  },
+  {
+    "category": "Tour numerals",
+    "name": "Tour numeral",
+    "variant": "UN (silver Arabic)",
+    "size": "",
+    "wiki": "United Nations Medal",
+    "commons_file": "Award numeral 2.svg",
+    "device_display": "UN (silver Arabic) (Tour numeral)"
+  },
+  {
+    "category": "Tour numerals",
+    "name": "Tour numeral",
+    "variant": "NATO (bronze Arabic, first type)",
+    "size": "",
+    "wiki": "NATO Medal",
+    "commons_file": "Award numeral 3.svg",
+    "device_display": "NATO (bronze Arabic, first type) (Tour numeral)"
+  },
+  {
+    "category": "Tour numerals",
+    "name": "Tour numeral",
+    "variant": "NATO (second type, on clasp plate)",
+    "size": "",
+    "wiki": "NATO Medal",
+    "commons_file": "Award numeral 4.svg",
+    "device_display": "NATO (second type, on clasp plate) (Tour numeral)"
+  },
+  {
+    "category": "Campaign star clasps",
+    "name": "1939-45 Star clasp",
+    "variant": "Battle of Britain",
+    "size": "",
+    "wiki": "1939-45 Star",
+    "commons_file": "39-45_Star_BAR.svg",
+    "device_display": "Battle of Britain (1939-45 Star clasp)"
+  },
+  {
+    "category": "Campaign star clasps",
+    "name": "Atlantic Star clasp",
+    "variant": "France and Germany",
+    "size": "",
+    "wiki": "Atlantic Star",
+    "commons_file": "Clasp_-_Atlantic_&_France_and_Germany.png",
+    "device_display": "France and Germany (Atlantic Star clasp)"
+  },
+  {
+    "category": "Campaign star clasps",
+    "name": "Atlantic Star clasp",
+    "variant": "Air Crew Europe",
+    "size": "",
+    "wiki": "Atlantic Star",
+    "commons_file": "Clasp_-_Atlantic_&_Air_Crew_Europe.png",
+    "device_display": "Air Crew Europe (Atlantic Star clasp)"
+  }
+]

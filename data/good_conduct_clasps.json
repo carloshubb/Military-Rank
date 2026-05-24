@@ -1,0 +1,86 @@
+[
+  {
+    "metal": "Bronze",
+    "loops": 2,
+    "file": "bronze_good_conduct_clasp_2_loops.png",
+    "display": "Bronze Good Conduct Clasp with Two Loops"
+  },
+  {
+    "metal": "Bronze",
+    "loops": 3,
+    "file": "bronze_good_conduct_clasp_3_loops.png",
+    "display": "Bronze Good Conduct Clasp with Three Loops"
+  },
+  {
+    "metal": "Bronze",
+    "loops": 4,
+    "file": "bronze_good_conduct_clasp_4_loops.png",
+    "display": "Bronze Good Conduct Clasp with Four Loops"
+  },
+  {
+    "metal": "Bronze",
+    "loops": 5,
+    "file": "bronze_good_conduct_clasp_5_loops.png",
+    "display": "Bronze Good Conduct Clasp with Five Loops"
+  },
+  {
+    "metal": "Silver",
+    "loops": 1,
+    "file": "silver_good_conduct_clasp_1_loop.png",
+    "display": "Silver Good Conduct Clasp with One Loop"
+  },
+  {
+    "metal": "Silver",
+    "loops": 2,
+    "file": "silver_good_conduct_clasp_2_loops.png",
+    "display": "Silver Good Conduct Clasp with Two Loops"
+  },
+  {
+    "metal": "Silver",
+    "loops": 3,
+    "file": "silver_good_conduct_clasp_3_loops.png",
+    "display": "Silver Good Conduct Clasp with Three Loops"
+  },
+  {
+    "metal": "Silver",
+    "loops": 4,
+    "file": "silver_good_conduct_clasp_4_loops.png",
+    "display": "Silver Good Conduct Clasp with Four Loops"
+  },
+  {
+    "metal": "Silver",
+    "loops": 5,
+    "file": "silver_good_conduct_clasp_5_loops.png",
+    "display": "Silver Good Conduct Clasp with Five Loops"
+  },
+  {
+    "metal": "Gold",
+    "loops": 1,
+    "file": "gold_good_conduct_clasp_1_loop.png",
+    "display": "Gold Good Conduct Clasp with One Loop"
+  },
+  {
+    "metal": "Gold",
+    "loops": 2,
+    "file": "gold_good_conduct_clasp_2_loops.png",
+    "display": "Gold Good Conduct Clasp with Two Loops"
+  },
+  {
+    "metal": "Gold",
+    "loops": 3,
+    "file": "gold_good_conduct_clasp_3_loops.png",
+    "display": "Gold Good Conduct Clasp with Three Loops"
+  },
+  {
+    "metal": "Gold",
+    "loops": 4,
+    "file": "gold_good_conduct_clasp_4_loops.png",
+    "display": "Gold Good Conduct Clasp with Four Loops"
+  },
+  {
+    "metal": "Gold",
+    "loops": 5,
+    "file": "gold_good_conduct_clasp_5_loops.png",
+    "display": "Gold Good Conduct Clasp with Five Loops"
+  }
+]

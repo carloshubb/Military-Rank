@@ -1,0 +1,140 @@
+list of U.S. military service devices for medals and ribbons:
+
+{{columns-list|colwidth=22em|
+* [[5/16 inch star]] (gold or silver)
+* [["A" Device]]
+* [[Arrowhead device]]
+* [[Berlin Airlift Device]] ([[Cold War]], 1947–1948)
+* [[Service star|Battle star]] ({{frac|3|16}}"), bronze or silver
+* [["C" device]] ({{frac|1|4}}")
+* [[Campaign clasp]]
+* [[Service star|Campaign star]] ({{frac|3|16}}"), bronze or silver 
+* [[Citation Star]] ({{frac|3|16}}"), [[World War I|WW I]], "Silver Star"
+* [[Navy "E" Ribbon|"E" device]] (Navy)
+* [[Enlistment Bar]]
+* [[Fleet Marine Force Combat Operation Insignia]]
+* [[Presidential Unit Citation (United States)#USS Triton (SSRN-586)|Globe Device]]
+* [[Gold frame]]
+* [[Good Conduct Loop]]
+* [[Hourglass Device]]
+* [[Presidential Unit Citation (United States)#Special clasp|Hurricane Device]]
+* [[Marksmanship Device]]
+* [[World War I Victory Medal (United States)|Maltese Cross]]
+* [[Mobilization device|"M" Device]]
+* [[Presidential Unit Citation (United States)#Special Clasps|"N" Device (Navy)]]
+* [[Nuclear Deterrence Operations Service Medal#"N" Device|"N" Device (Air Force)]]
+* [[Navy Commendation Star]] ({{frac|3|16}})", WW I, silver
+* [[Award numerals|Numeral device]]
+* [[Oak leaf cluster]]  ({{frac|5|16}}" or {{frac|13|32}}"), bronze or silver 
+* [[Operational Distinguishing Device]]
+* [["R" device]] ({{frac|1|4}}")
+* [[Service star]] ({{frac|3|16}}"), bronze, silver and gold
+* [[Strike/Flight numerals]]
+* [["V" device]]
+* [[Wintered Over Device]]
+* [[Wake Island Device]] (World War II)
+}}
+
+==Examples of service ribbons with devices==
+The following are examples of various devices affixed to different service ribbons:
+{|
+|[[File:Legion of Merit ribbon.svg|106px]]<span style="position:relative; top:0; left:-61px; display:inline-block; width:0;">[[File:'C' Device.png|15px]]</span>
+|[[Legion of Merit]] with "C" device
+|-
+|{{ribbon devices|number=7|type=oak|ribbon=Distinguished Flying Cross ribbon.svg|width=106}}
+|[[Distinguished Flying Cross (United States)|Distinguished Flying Cross]] with one silver and two bronze Oak Leaf Clusters indicating a total of eight awards
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=Bronze Star Medal ribbon with "V" device, 1st award.svg|width=106}}
+|[[Bronze Star Medal]] with bronze "V" Device
+|-
+|[[File:Meritorious Service Medal ribbon.svg|106px]]<span style="position:relative; top:0; left:-61px; display:inline-block; width:0;">[[File:'R' Device.png|17px]]</span>
+|[[Meritorious Service Medal (United States)|Meritorious Service Medal]] with "R" device
+|-
+|{{ribbon devices|number=0|type=award-star|ribbon=Air Medal ribbon.svg|width=106}}<span style="position:relative; top:0; left:-63px; display:inline-block; width:0;">[[File:Bronze V with wreath.png|22px]]</span><span style="position:relative; top:0; left:-97px; display:inline-block; width:0;">[[File:Award numeral 5 golden.png|21px]]</span><span style="position:relative; top:0; left:-27px; display:inline-block; width:0;">[[File:Award numeral 3.svg|17px]]</span>
+|[[Air Medal]], five awards, of which four were for valor, and bronze [[Strike/Flight numeral]] 3 (Navy and Marine Corps)
+|-
+|{{ribbon devices|number=0|type=award-star|ribbon=Air Medal ribbon.svg|width=106}}<span style="position:relative; top:0; left:-98px; display:inline-block; width:0;">[[File:Award numeral 5 golden.png|21px]]</span><span style="position:relative; top:0; left:-73px; display:inline-block; width:0;">[[File:"V" device, brass.svg|20px]]</span><span style="position:relative; top:0; left:-48px; display:inline-block; width:0;">[[File:'C' Device.png|15px]]</span><span style="position:relative; top:0; left:-27px; display:inline-block; width:0;">[[File:'R' Device.png|17px]]</span>
+|[[Air Medal]], five awards, of which one was for valor, one for combat, and one for remote
+|-
+|{{ribbon devices|number=6|type=award-star|other_device=gas|ribbon=U.S. Coast Guard Achievement Medal ribbon.svg|width=106}}
+|[[Coast Guard Achievement Medal]] with one silver and two gold 5/16 inch stars indicating a total of eight awards
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=AGC 10.jpg|width=106}}
+|[[Army Good Conduct Medal]] (10 awards)
+|-
+|{{ribbon devices|number=5|type=service-star|other_device=fmf|ribbon=Armed Forces Expedtionary Medal ribbon.svg|width=106}}
+|[[Armed Forces Expeditionary Medal]] with Fleet Marine Force Combat Operation Insignia and one silver 3/16 inch Service Star indicating a total of six awards
+|-
+|{{ribbon devices|number=2|type=service-star|other_device=arrowhead|ribbon=Vietnam Service Medal ribbon.svg|width=106}}
+|[[Vietnam Service Medal]] with Arrowhead Device indicating at least one combat jump/amphibious assault and two bronze 3/16 inch Campaign Stars
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=Nuclear Deterrence Operations Service Medal ribbon.svg|width=106}}<span style="position:relative; top:0; left:-61px; display:inline-block; width:0;">[[File:Nuclear Deterrence Operations 'N' Device.png|16px]]</span>
+|[[Nuclear Deterrence Operations Service Medal]] with "N" Device
+|-
+|[[File:Overseas Short Tour Ribbon with A Device.jpg|106px]]
+|[[Air Force Overseas Short Tour Service Ribbon]] with Arctic Device
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=Armed Forces Reserve Medal with Bronze Hour and M 3.png|width=106}}
+|[[Armed Forces Reserve Medal]] with bronze Hourglass Device for ten years of service, "M" Device for mobilization, and "3" Numeral Device indicating three mobilizations
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=Air Force Expeditionary Service Ribbon with gold frame.png|width=106}}
+|[[Air Force Expeditionary Service Ribbon]] with [[gold frame]]
+|-
+|{{Ribbon devices|number=0|type=service-star|ribbon=World War I Victory Medal ribbon.svg|width=106}}<span style="position:relative; top:0; left:-63px; display:inline-block; width:0;">[[File:Cross-Pattee-Heraldry.svg|18px]]</span>
+|[[World War I Victory Medal (United States)|World War I Victory Medal]] with bronze [[Maltese cross]] ''(for Marines fighting in France and not eligible for a [[battle clasp]], also for parts of Navy Medical Corps)''
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=ADSM A.png|width=106}}
+|[[American Defense Service Medal]] with Atlantic device
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=AirliftDev.jpg|width=106}}
+|[[Army of Occupation Medal]] with Berlin Airlift Device
+|-
+|[[File:Armed Forces Reserve Medal ribbon.svg|106px]]<span style="position:relative; top: 0px; left: -63px; display: inline-block; width: 0;">[[File:Bronze M Device.svg|19px]]</span><span style="position:relative; top: 0px; left: -102px; display: inline-block; width: 0;">[[File:Hourglass Device Gold.svg|16px]]</span><span style="position:relative; top: 0px; left: -85px; display: inline-block; width: 0;">[[File:Hourglass device bronze.gif|16px]]</span>
+|[[Armed Forces Reserve Medal]] with "M" device for mobilization and gold and bronze hourglass devices for 40 years of Reserve service (30 years and 10 years respectively)
+|-
+|[[File:USCG Distinguished Marksman Ribbon.png|106px]]
+|[[Marksmanship badges (United States)|Coast Guard Distinguished Marksman Award for Rifle]]
+|-
+|[[File:USCG Silver Pistol Shot EIC Ribbon.png|106px]]
+|[[Marksmanship badges (United States)|Coast Guard Silver Pistol Shot Excellence-In-Competition Award]]
+|-
+|[[File:USCG Bronze Rifle EIC Ribbon.png|106px]]
+|[[Marksmanship badges (United States)|Coast Guard Bronze Rifle Excellence-In-Competition Award]]
+|-
+|[[File:Coast Guard Expert Pistol Shot Ribbon.svg|106px]]
+|Coast Guard Pistol [[Marksmanship Medal]] (a Coast Guard Pistol [[Marksmanship Ribbon]] with silver [[Marksmanship Device|Expert Device]])
+|-
+|[[File:United States Navy Rifle Marksmanship Ribbon with sharpshooter device.svg|106px]]
+|[[Marksmanship Ribbon|Navy Rifle Marksmanship Ribbon]] with bronze [[Marksmanship Device|Sharpshooter Device]]
+|-
+|{{ribbon devices|number=0|type=numeral|ribbon=USA - DOD Exceptional Civilian Service Award.png|width=106}}<span style="position:relative; top: 0px; left: -71px; display: inline-block; width: 0;">[[File:DoD CIV ADD AWARDS GOLD.png|18px]]</span><span style="position:relative; top: 0px; left: -53px; display: inline-block; width: 0;">[[File:DoD CIV ADD AWARDS BRONZE.png|18px]]</span>
+|[[Secretary of Defense Exceptional Civilian Service Award]] with gold and bronze palm devices
+|-
+|[[File:Missouri National Guard Governors Twelve Ribbon with Hawthorn Cluster Devices.png|106px]]
+|[[Missouri National Guard]] Governors Twelve Ribbon with three hawthorn clusters
+|}
+; Unit awards
+{|
+|[[File:Battle Effectiveness Award ribbon, 4th award.svg|106px]]
+|[[Navy E Ribbon]] with silver wreathed E device (four or more awards)
+|-
+|[[File:USS Nautilus Navy PUC.png|106px]]
+|Navy [[Presidential Unit Citation (United States)|Presidential Unit Citation]] with Nautilus device
+|-
+|[[File:Pucribbontriton1.JPG|106px]]
+|Navy [[Presidential Unit Citation (United States)|Presidential Unit Citation]] with Globe device
+|-
+|{{ribbon devices|number=0|type=oak|ribbon=USA - CG PUC Hurricane Katrina.png|width=106}}
+|Coast Guard [[Presidential Unit Citation (United States)|Presidential Unit Citation]] with Hurricane Device
+|-
+|{{ribbon devices|number=0|type=award-star|other_device=odd|ribbon=Coast Guard Unit Commendation ribbon.svg|width=106}}
+|[[Coast Guard Unit Commendation]] with Operational Distinguishing Device
+|}
+
+== References ==
+{{reflist}}
+
+{{US military navbox}}
+
+[[Category:United States military award devices|*]]
+[[Category:United States military-related lists|Award devices]]

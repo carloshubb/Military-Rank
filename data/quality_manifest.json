@@ -1,0 +1,1130 @@
+[
+  {
+    "base": "5/16 inch star",
+    "wiki": "5/16 inch star",
+    "variant": "Gold",
+    "size": "5/16 inch",
+    "file": "1_golden_star.svg",
+    "label": "Gold",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "5/16 inch star",
+    "wiki": "5/16 inch star",
+    "variant": "Silver",
+    "size": "5/16 inch",
+    "file": "Award-star-silver-3d.png",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"A\" Device",
+    "wiki": "\"A\" Device",
+    "variant": "",
+    "size": "",
+    "file": "\"A\"_Device_Atlantic.png",
+    "label": "",
+    "services": [
+      "Army",
+      "Air Force",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Arrowhead device",
+    "wiki": "Arrowhead device",
+    "variant": "",
+    "size": "",
+    "file": "Arrowhead_device.svg",
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Berlin Airlift Device",
+    "wiki": "Berlin Airlift Device",
+    "variant": "",
+    "size": "",
+    "file": "Berlin-airlift-device.png",
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Battle star",
+    "wiki": "Service star",
+    "variant": "Bronze",
+    "size": "3/16 inch",
+    "file": "Ribbonstar-bronze.svg",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Battle star",
+    "wiki": "Service star",
+    "variant": "Silver",
+    "size": "3/16 inch",
+    "file": "Silver-service-star-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"C\" device",
+    "wiki": "\"C\" device",
+    "variant": "Bronze",
+    "size": "1/4 inch",
+    "file": "Ribbon_Device_C_Bronze.png",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"C\" device",
+    "wiki": "\"C\" device",
+    "variant": "Silver",
+    "size": "1/4 inch",
+    "file": "Ribbon_Device_C_Silver.png",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"C\" device",
+    "wiki": "\"C\" device",
+    "variant": "Gold",
+    "size": "1/4 inch",
+    "file": "Ribbon_Device_C_Gold.png",
+    "label": "Gold",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"C\" device",
+    "wiki": "\"C\" device",
+    "variant": "Bronze with Wreath",
+    "size": "1/4 inch",
+    "file": "Ribbon_Device_C_Bronze_w_Wreath.png",
+    "label": "Bronze with Wreath",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"C\" device",
+    "wiki": "\"C\" device",
+    "variant": "Silver with Wreath",
+    "size": "1/4 inch",
+    "file": "Ribbon_Device_C_Silver_w_Wreath.png",
+    "label": "Silver with Wreath",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"C\" device",
+    "wiki": "\"C\" device",
+    "variant": "Gold with Wreath",
+    "size": "1/4 inch",
+    "file": "Ribbon_Device_C_Gold_w_Wreath.png",
+    "label": "Gold with Wreath",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Campaign clasp",
+    "wiki": "Campaign clasp",
+    "variant": "",
+    "size": "",
+    "file": null,
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Campaign star",
+    "wiki": "Service star",
+    "variant": "Bronze",
+    "size": "3/16 inch",
+    "file": "Ribbonstar-bronze.svg",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Campaign star",
+    "wiki": "Service star",
+    "variant": "Silver",
+    "size": "3/16 inch",
+    "file": "Silver-service-star-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Citation Star",
+    "wiki": "Citation Star",
+    "variant": "Silver",
+    "size": "3/16 inch",
+    "file": "Silver-service-star-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Enlistment Bar",
+    "wiki": "Enlistment Bar",
+    "variant": "",
+    "size": "",
+    "file": null,
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Fleet Marine Force Combat Operation Insignia",
+    "wiki": "Fleet Marine Force Combat Operation Insignia",
+    "variant": "",
+    "size": "",
+    "file": "Fleet_Marine_Force_Combat_Insignia.svg",
+    "label": "",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Globe Device",
+    "wiki": "Presidential Unit Citation (United States)",
+    "variant": "",
+    "size": "",
+    "file": null,
+    "label": "",
+    "services": [
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Gold frame",
+    "wiki": "Gold frame",
+    "variant": "",
+    "size": "",
+    "file": null,
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Bronze|2",
+    "size": "",
+    "file": "bronze_good_conduct_clasp_2_loops.png",
+    "label": "Bronze Good Conduct Clasp with Two Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Bronze|3",
+    "size": "",
+    "file": "bronze_good_conduct_clasp_3_loops.png",
+    "label": "Bronze Good Conduct Clasp with Three Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Bronze|4",
+    "size": "",
+    "file": "bronze_good_conduct_clasp_4_loops.png",
+    "label": "Bronze Good Conduct Clasp with Four Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Bronze|5",
+    "size": "",
+    "file": "bronze_good_conduct_clasp_5_loops.png",
+    "label": "Bronze Good Conduct Clasp with Five Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Silver|1",
+    "size": "",
+    "file": "silver_good_conduct_clasp_1_loop.png",
+    "label": "Silver Good Conduct Clasp with One Loop",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Silver|2",
+    "size": "",
+    "file": "silver_good_conduct_clasp_2_loops.png",
+    "label": "Silver Good Conduct Clasp with Two Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Silver|3",
+    "size": "",
+    "file": "silver_good_conduct_clasp_3_loops.png",
+    "label": "Silver Good Conduct Clasp with Three Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Silver|4",
+    "size": "",
+    "file": "silver_good_conduct_clasp_4_loops.png",
+    "label": "Silver Good Conduct Clasp with Four Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Silver|5",
+    "size": "",
+    "file": "silver_good_conduct_clasp_5_loops.png",
+    "label": "Silver Good Conduct Clasp with Five Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Gold|1",
+    "size": "",
+    "file": "gold_good_conduct_clasp_1_loop.png",
+    "label": "Gold Good Conduct Clasp with One Loop",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Gold|2",
+    "size": "",
+    "file": "gold_good_conduct_clasp_2_loops.png",
+    "label": "Gold Good Conduct Clasp with Two Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Gold|3",
+    "size": "",
+    "file": "gold_good_conduct_clasp_3_loops.png",
+    "label": "Gold Good Conduct Clasp with Three Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Gold|4",
+    "size": "",
+    "file": "gold_good_conduct_clasp_4_loops.png",
+    "label": "Gold Good Conduct Clasp with Four Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Good Conduct Clasp",
+    "wiki": "Army Good Conduct Medal",
+    "variant": "Gold|5",
+    "size": "",
+    "file": "gold_good_conduct_clasp_5_loops.png",
+    "label": "Gold Good Conduct Clasp with Five Loops",
+    "services": [
+      "Army"
+    ],
+    "local_subdir": "good_conduct_clasps"
+  },
+  {
+    "base": "Hourglass Device",
+    "wiki": "Hourglass Device",
+    "variant": "Bronze",
+    "size": "",
+    "file": "Hourglass_device_bronze.gif",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Hourglass Device",
+    "wiki": "Hourglass Device",
+    "variant": "Gold",
+    "size": "",
+    "file": "Hourglass_Device_Gold.svg",
+    "label": "Gold",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Hurricane Device",
+    "wiki": "Presidential Unit Citation (United States)",
+    "variant": "",
+    "size": "",
+    "file": null,
+    "label": "",
+    "services": [
+      "Coast Guard"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Marksmanship Device",
+    "wiki": "Marksmanship Device",
+    "variant": "Expert",
+    "size": "",
+    "file": "MarksmanDevice.jpg",
+    "label": "Expert",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Maltese Cross",
+    "wiki": "World War I Victory Medal (United States)",
+    "variant": "Bronze",
+    "size": "",
+    "file": "Cross-Pattee-Heraldry.svg",
+    "label": "Bronze",
+    "services": [
+      "Marines",
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"M\" Device",
+    "wiki": "Mobilization device",
+    "variant": "",
+    "size": "",
+    "file": "Bronze_M_Device.svg",
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"N\" Device (Navy)",
+    "wiki": "Presidential Unit Citation (United States)",
+    "variant": "",
+    "size": "",
+    "file": null,
+    "label": "",
+    "services": [
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"N\" Device (Air Force)",
+    "wiki": "Nuclear Deterrence Operations Service Medal#\"N\" Device",
+    "variant": "",
+    "size": "",
+    "file": "Nuclear_Deterrence_Operations_'N'_Device.png",
+    "label": "",
+    "services": [
+      "Air Force",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Navy Commendation Star",
+    "wiki": "Navy Commendation Star",
+    "variant": "Silver",
+    "size": "3/16 inch",
+    "file": "Silver-service-star-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "1",
+    "size": "",
+    "file": "Award numeral 1.png",
+    "label": "1",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "2",
+    "size": "",
+    "file": "Award numeral 2.svg",
+    "label": "2",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "3",
+    "size": "",
+    "file": "Award numeral 3.svg",
+    "label": "3",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "4",
+    "size": "",
+    "file": "Award numeral 4.svg",
+    "label": "4",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "5",
+    "size": "",
+    "file": "Award numeral 5 golden.png",
+    "label": "5",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "6",
+    "size": "",
+    "file": "Award numeral 6.png",
+    "label": "6",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "7",
+    "size": "",
+    "file": "Award numeral 7.svg",
+    "label": "7",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "8",
+    "size": "",
+    "file": "Award numeral 8.png",
+    "label": "8",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Numeral device",
+    "wiki": "Award numerals",
+    "variant": "9",
+    "size": "",
+    "file": "Award numeral 9.png",
+    "label": "9",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Oak leaf cluster",
+    "wiki": "Oak leaf cluster",
+    "variant": "Bronze",
+    "size": "5/16 inch",
+    "file": "Bronze_oak_leaf-3d.svg",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Oak leaf cluster",
+    "wiki": "Oak leaf cluster",
+    "variant": "Silver",
+    "size": "5/16 inch",
+    "file": "Silver_oakleaf-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Oak leaf cluster",
+    "wiki": "Oak leaf cluster",
+    "variant": "Bronze",
+    "size": "13/32 inch",
+    "file": "Bronze_oak_leaf-3d.svg",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Oak leaf cluster",
+    "wiki": "Oak leaf cluster",
+    "variant": "Silver",
+    "size": "13/32 inch",
+    "file": "Silver_oakleaf-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Operational Distinguishing Device",
+    "wiki": "Operational Distinguishing Device",
+    "variant": "",
+    "size": "",
+    "file": "Operational_Distinguishing_Device.png",
+    "label": "",
+    "services": [
+      "Coast Guard"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"R\" device",
+    "wiki": "\"R\" device",
+    "variant": "",
+    "size": "1/4 inch",
+    "file": "'R' Device.png",
+    "label": "",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Service star",
+    "wiki": "Service star",
+    "variant": "Bronze",
+    "size": "3/16 inch",
+    "file": "Ribbonstar-bronze.svg",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Service star",
+    "wiki": "Service star",
+    "variant": "Silver",
+    "size": "3/16 inch",
+    "file": "Silver-service-star-3d.svg",
+    "label": "Silver",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Service star",
+    "wiki": "Service star",
+    "variant": "Gold",
+    "size": "3/16 inch",
+    "file": "1_golden_star.svg",
+    "label": "Gold",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "1",
+    "size": "",
+    "file": "Award numeral 1.png",
+    "label": "1",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "2",
+    "size": "",
+    "file": "Award numeral 2.svg",
+    "label": "2",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "3",
+    "size": "",
+    "file": "Award numeral 3.svg",
+    "label": "3",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "4",
+    "size": "",
+    "file": "Award numeral 4.svg",
+    "label": "4",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "5",
+    "size": "",
+    "file": "Award numeral 5 golden.png",
+    "label": "5",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "6",
+    "size": "",
+    "file": "Award numeral 6.png",
+    "label": "6",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "7",
+    "size": "",
+    "file": "Award numeral 7.svg",
+    "label": "7",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "8",
+    "size": "",
+    "file": "Award numeral 8.png",
+    "label": "8",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Strike/Flight numeral",
+    "wiki": "Strike/Flight numerals",
+    "variant": "9",
+    "size": "",
+    "file": "Award numeral 9.png",
+    "label": "9",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"E\" device",
+    "wiki": "Navy E Ribbon",
+    "variant": "Bronze",
+    "size": "",
+    "file": "E device with wreath.jpg",
+    "label": "Bronze",
+    "services": [
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "\"V\" device",
+    "wiki": "\"V\" device",
+    "variant": "Bronze",
+    "size": "",
+    "file": "\"V\" device, brass.svg",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Army",
+      "Coast Guard",
+      "Marines",
+      "Navy",
+      "Space Force"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Wintered Over Device",
+    "wiki": "Wintered Over Device",
+    "variant": "Bronze",
+    "size": "",
+    "file": "Wintered_Over_Device_Bronze.png",
+    "label": "Bronze",
+    "services": [
+      "Air Force",
+      "Coast Guard",
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Wintered Over Device",
+    "wiki": "Wintered Over Device",
+    "variant": "Gold",
+    "size": "",
+    "file": "Wintered_Over_Device_Gold.png",
+    "label": "Gold",
+    "services": [
+      "Air Force",
+      "Coast Guard",
+      "Navy"
+    ],
+    "local_subdir": null
+  },
+  {
+    "base": "Wake Island Device",
+    "wiki": "Wake Island Device",
+    "variant": "",
+    "size": "",
+    "file": "'W'_Wake_Island_Device.png",
+    "label": "",
+    "services": [
+      "Navy",
+      "Marines"
+    ],
+    "local_subdir": null
+  }
+]

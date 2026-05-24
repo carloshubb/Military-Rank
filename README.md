@@ -1,2 +1,0 @@
-# Military-Rank
-Scraping work

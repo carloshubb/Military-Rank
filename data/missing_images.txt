@@ -1,0 +1,242 @@
+"C" device / Air Force — Download failed — retry later
+"M" Device / Air Force — Download failed — retry later
+"N" Device (Air Force) / Air Force — Download failed — retry later
+"R" device / Air Force — Download failed — retry later
+Arrowhead device / Air Force — Download failed — retry later
+Bronze "V" device / Air Force — Download failed — retry later
+Bronze Battle star / Air Force — No source file configured
+Bronze Campaign star / Air Force — No source file configured
+Bronze Hourglass Device / Air Force — Download failed — retry later
+Bronze Oak leaf cluster / Air Force — Download failed — retry later
+Bronze Oak leaf cluster / Air Force — Download failed — retry later
+Bronze Service star / Air Force — No source file configured
+Bronze Wintered Over Device / Air Force — Download failed — retry later
+Campaign clasp / Air Force — No isolated device image on Wikipedia — needs manual image
+Enlistment Bar / Air Force — No isolated device image on Wikipedia — needs manual image
+Gold 5/16 inch star / Air Force — Download failed — retry later
+Gold frame / Air Force — No isolated device image on Wikipedia — needs manual image
+Gold Hourglass Device / Air Force — Download failed — retry later
+Gold Service star / Air Force — Download failed — retry later
+Gold Wintered Over Device / Air Force — Download failed — retry later
+Numeral device 1 / Air Force — Download failed — retry later
+Numeral device 2 / Air Force — Download failed — retry later
+Numeral device 3 / Air Force — Download failed — retry later
+Numeral device 4 / Air Force — Download failed — retry later
+Numeral device 5 / Air Force — Download failed — retry later
+Numeral device 6 / Air Force — Download failed — retry later
+Numeral device 7 / Air Force — Download failed — retry later
+Numeral device 8 / Air Force — Download failed — retry later
+Numeral device 9 / Air Force — Download failed — retry later
+Sharpshooter Marksmanship Device / Air Force — Only ribbon/composite available — needs manual image
+Silver 5/16 inch star / Air Force — Download failed — retry later
+Silver Battle star / Air Force — Download failed — retry later
+Silver Campaign star / Air Force — Download failed — retry later
+Silver Citation Star / Air Force — Download failed — retry later
+Silver Oak leaf cluster / Air Force — Download failed — retry later
+Silver Oak leaf cluster / Air Force — Download failed — retry later
+Silver Service star / Air Force — Download failed — retry later
+"C" device / Army — Download failed — retry later
+"M" Device / Army — Download failed — retry later
+"R" device / Army — Download failed — retry later
+Arrowhead device / Army — Download failed — retry later
+Bronze "V" device / Army — Download failed — retry later
+Bronze Battle star / Army — No source file configured
+Bronze Campaign star / Army — No source file configured
+Bronze Hourglass Device / Army — Download failed — retry later
+Bronze Oak leaf cluster / Army — Download failed — retry later
+Bronze Oak leaf cluster / Army — Download failed — retry later
+Bronze Service star / Army — No source file configured
+Campaign clasp / Army — No isolated device image on Wikipedia — needs manual image
+Enlistment Bar / Army — No isolated device image on Wikipedia — needs manual image
+Gold 5/16 inch star / Army — Download failed — retry later
+Gold frame / Army — No isolated device image on Wikipedia — needs manual image
+Gold Hourglass Device / Army — Download failed — retry later
+Gold Service star / Army — Download failed — retry later
+Numeral device 1 / Army — Download failed — retry later
+Numeral device 2 / Army — Download failed — retry later
+Numeral device 3 / Army — Download failed — retry later
+Numeral device 4 / Army — Download failed — retry later
+Numeral device 5 / Army — Download failed — retry later
+Numeral device 6 / Army — Download failed — retry later
+Numeral device 7 / Army — Download failed — retry later
+Numeral device 8 / Army — Download failed — retry later
+Numeral device 9 / Army — Download failed — retry later
+Sharpshooter Marksmanship Device / Army — Only ribbon/composite available — needs manual image
+Silver 5/16 inch star / Army — Download failed — retry later
+Silver Battle star / Army — Download failed — retry later
+Silver Campaign star / Army — Download failed — retry later
+Silver Citation Star / Army — Download failed — retry later
+Silver Oak leaf cluster / Army — Download failed — retry later
+Silver Oak leaf cluster / Army — Download failed — retry later
+Silver Service star / Army — Download failed — retry later
+"C" device / Coast Guard — Download failed — retry later
+"M" Device / Coast Guard — Download failed — retry later
+"R" device / Coast Guard — Download failed — retry later
+Arrowhead device / Coast Guard — Download failed — retry later
+Bronze "V" device / Coast Guard — Download failed — retry later
+Bronze Battle star / Coast Guard — No source file configured
+Bronze Campaign star / Coast Guard — No source file configured
+Bronze Hourglass Device / Coast Guard — Download failed — retry later
+Bronze Oak leaf cluster / Coast Guard — Download failed — retry later
+Bronze Oak leaf cluster / Coast Guard — Download failed — retry later
+Bronze Service star / Coast Guard — No source file configured
+Bronze Wintered Over Device / Coast Guard — Download failed — retry later
+Campaign clasp / Coast Guard — No isolated device image on Wikipedia — needs manual image
+Enlistment Bar / Coast Guard — No isolated device image on Wikipedia — needs manual image
+Gold 5/16 inch star / Coast Guard — Download failed — retry later
+Gold Hourglass Device / Coast Guard — Download failed — retry later
+Gold Service star / Coast Guard — Download failed — retry later
+Gold Wintered Over Device / Coast Guard — Download failed — retry later
+Hurricane Device / Coast Guard — No isolated device image on Wikipedia — needs manual image
+Numeral device 1 / Coast Guard — Download failed — retry later
+Numeral device 2 / Coast Guard — Download failed — retry later
+Numeral device 3 / Coast Guard — Download failed — retry later
+Numeral device 4 / Coast Guard — Download failed — retry later
+Numeral device 5 / Coast Guard — Download failed — retry later
+Numeral device 6 / Coast Guard — Download failed — retry later
+Numeral device 7 / Coast Guard — Download failed — retry later
+Numeral device 8 / Coast Guard — Download failed — retry later
+Numeral device 9 / Coast Guard — Download failed — retry later
+Operational Distinguishing Device / Coast Guard — Download failed — retry later
+Sharpshooter Marksmanship Device / Coast Guard — Only ribbon/composite available — needs manual image
+Silver 5/16 inch star / Coast Guard — Download failed — retry later
+Silver Battle star / Coast Guard — Download failed — retry later
+Silver Campaign star / Coast Guard — Download failed — retry later
+Silver Citation Star / Coast Guard — Download failed — retry later
+Silver Oak leaf cluster / Coast Guard — Download failed — retry later
+Silver Oak leaf cluster / Coast Guard — Download failed — retry later
+Silver Service star / Coast Guard — Download failed — retry later
+"C" device / Marines — Download failed — retry later
+"M" Device / Marines — Download failed — retry later
+"R" device / Marines — Download failed — retry later
+Arrowhead device / Marines — Download failed — retry later
+Bronze "V" device / Marines — Download failed — retry later
+Bronze Battle star / Marines — No source file configured
+Bronze Campaign star / Marines — No source file configured
+Bronze Hourglass Device / Marines — Download failed — retry later
+Bronze Maltese Cross / Marines — Download failed — retry later
+Bronze Oak leaf cluster / Marines — Download failed — retry later
+Bronze Oak leaf cluster / Marines — Download failed — retry later
+Bronze Service star / Marines — No source file configured
+Campaign clasp / Marines — No isolated device image on Wikipedia — needs manual image
+Enlistment Bar / Marines — No isolated device image on Wikipedia — needs manual image
+Fleet Marine Force Combat Operation Insignia / Marines — Download failed — retry later
+Gold 5/16 inch star / Marines — Download failed — retry later
+Gold Hourglass Device / Marines — Download failed — retry later
+Gold Service star / Marines — Download failed — retry later
+Good Conduct Loop / Marines — No isolated device image on Wikipedia — needs manual image
+Numeral device 1 / Marines — Download failed — retry later
+Numeral device 2 / Marines — Download failed — retry later
+Numeral device 3 / Marines — Download failed — retry later
+Numeral device 4 / Marines — Download failed — retry later
+Numeral device 5 / Marines — Download failed — retry later
+Numeral device 6 / Marines — Download failed — retry later
+Numeral device 7 / Marines — Download failed — retry later
+Numeral device 8 / Marines — Download failed — retry later
+Numeral device 9 / Marines — Download failed — retry later
+Sharpshooter Marksmanship Device / Marines — Only ribbon/composite available — needs manual image
+Silver 5/16 inch star / Marines — Download failed — retry later
+Silver Battle star / Marines — Download failed — retry later
+Silver Campaign star / Marines — Download failed — retry later
+Silver Citation Star / Marines — Download failed — retry later
+Silver Oak leaf cluster / Marines — Download failed — retry later
+Silver Oak leaf cluster / Marines — Download failed — retry later
+Silver Service star / Marines — Download failed — retry later
+Strike/Flight numeral 1 / Marines — Download failed — retry later
+Strike/Flight numeral 2 / Marines — Download failed — retry later
+Strike/Flight numeral 3 / Marines — Download failed — retry later
+Strike/Flight numeral 4 / Marines — Download failed — retry later
+Strike/Flight numeral 5 / Marines — Download failed — retry later
+Strike/Flight numeral 6 / Marines — Download failed — retry later
+Strike/Flight numeral 7 / Marines — Download failed — retry later
+Strike/Flight numeral 8 / Marines — Download failed — retry later
+Strike/Flight numeral 9 / Marines — Download failed — retry later
+Wake Island Device / Marines — Download failed — retry later
+"C" device / Navy — Download failed — retry later
+"M" Device / Navy — Download failed — retry later
+"N" Device (Navy) / Navy — No isolated device image on Wikipedia — needs manual image
+"R" device / Navy — Download failed — retry later
+Arrowhead device / Navy — Download failed — retry later
+Bronze "E" device / Navy — Download failed — retry later
+Bronze "V" device / Navy — Download failed — retry later
+Bronze Battle star / Navy — No source file configured
+Bronze Campaign star / Navy — No source file configured
+Bronze Hourglass Device / Navy — Download failed — retry later
+Bronze Maltese Cross / Navy — Download failed — retry later
+Bronze Oak leaf cluster / Navy — Download failed — retry later
+Bronze Oak leaf cluster / Navy — Download failed — retry later
+Bronze Service star / Navy — No source file configured
+Bronze Wintered Over Device / Navy — Download failed — retry later
+Campaign clasp / Navy — No isolated device image on Wikipedia — needs manual image
+Enlistment Bar / Navy — No isolated device image on Wikipedia — needs manual image
+Fleet Marine Force Combat Operation Insignia / Navy — Download failed — retry later
+Globe Device / Navy — No isolated device image on Wikipedia — needs manual image
+Gold 5/16 inch star / Navy — Download failed — retry later
+Gold Hourglass Device / Navy — Download failed — retry later
+Gold Service star / Navy — Download failed — retry later
+Gold Wintered Over Device / Navy — Download failed — retry later
+Good Conduct Loop / Navy — No isolated device image on Wikipedia — needs manual image
+Numeral device 1 / Navy — Download failed — retry later
+Numeral device 2 / Navy — Download failed — retry later
+Numeral device 3 / Navy — Download failed — retry later
+Numeral device 4 / Navy — Download failed — retry later
+Numeral device 5 / Navy — Download failed — retry later
+Numeral device 6 / Navy — Download failed — retry later
+Numeral device 7 / Navy — Download failed — retry later
+Numeral device 8 / Navy — Download failed — retry later
+Numeral device 9 / Navy — Download failed — retry later
+Sharpshooter Marksmanship Device / Navy — Only ribbon/composite available — needs manual image
+Silver "E" device / Navy — Only ribbon/composite available — needs manual image
+Silver 5/16 inch star / Navy — Download failed — retry later
+Silver Battle star / Navy — Download failed — retry later
+Silver Campaign star / Navy — Download failed — retry later
+Silver Citation Star / Navy — Download failed — retry later
+Silver Navy Commendation Star / Navy — Download failed — retry later
+Silver Oak leaf cluster / Navy — Download failed — retry later
+Silver Oak leaf cluster / Navy — Download failed — retry later
+Silver Service star / Navy — Download failed — retry later
+Strike/Flight numeral 1 / Navy — Download failed — retry later
+Strike/Flight numeral 2 / Navy — Download failed — retry later
+Strike/Flight numeral 3 / Navy — Download failed — retry later
+Strike/Flight numeral 4 / Navy — Download failed — retry later
+Strike/Flight numeral 5 / Navy — Download failed — retry later
+Strike/Flight numeral 6 / Navy — Download failed — retry later
+Strike/Flight numeral 7 / Navy — Download failed — retry later
+Strike/Flight numeral 8 / Navy — Download failed — retry later
+Strike/Flight numeral 9 / Navy — Download failed — retry later
+Wake Island Device / Navy — Download failed — retry later
+"C" device / Space Force — Download failed — retry later
+"M" Device / Space Force — Download failed — retry later
+"N" Device (Air Force) / Space Force — Download failed — retry later
+"R" device / Space Force — Download failed — retry later
+Arrowhead device / Space Force — Download failed — retry later
+Bronze "V" device / Space Force — Download failed — retry later
+Bronze Battle star / Space Force — No source file configured
+Bronze Campaign star / Space Force — No source file configured
+Bronze Hourglass Device / Space Force — Download failed — retry later
+Bronze Oak leaf cluster / Space Force — Download failed — retry later
+Bronze Oak leaf cluster / Space Force — Download failed — retry later
+Bronze Service star / Space Force — No source file configured
+Campaign clasp / Space Force — No isolated device image on Wikipedia — needs manual image
+Enlistment Bar / Space Force — No isolated device image on Wikipedia — needs manual image
+Gold 5/16 inch star / Space Force — Download failed — retry later
+Gold frame / Space Force — No isolated device image on Wikipedia — needs manual image
+Gold Hourglass Device / Space Force — Download failed — retry later
+Gold Service star / Space Force — Download failed — retry later
+Numeral device 1 / Space Force — Download failed — retry later
+Numeral device 2 / Space Force — Download failed — retry later
+Numeral device 3 / Space Force — Download failed — retry later
+Numeral device 4 / Space Force — Download failed — retry later
+Numeral device 5 / Space Force — Download failed — retry later
+Numeral device 6 / Space Force — Download failed — retry later
+Numeral device 7 / Space Force — Download failed — retry later
+Numeral device 8 / Space Force — Download failed — retry later
+Numeral device 9 / Space Force — Download failed — retry later
+Sharpshooter Marksmanship Device / Space Force — Only ribbon/composite available — needs manual image
+Silver 5/16 inch star / Space Force — Download failed — retry later
+Silver Battle star / Space Force — Download failed — retry later
+Silver Campaign star / Space Force — Download failed — retry later
+Silver Citation Star / Space Force — Download failed — retry later
+Silver Oak leaf cluster / Space Force — Download failed — retry later
+Silver Oak leaf cluster / Space Force — Download failed — retry later
+Silver Service star / Space Force — Download failed — retry later
